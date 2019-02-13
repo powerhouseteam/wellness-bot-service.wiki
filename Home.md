@@ -1,6 +1,11 @@
 Welcome to the wellness-bot-service wiki!
 
-Bot Framework Links
+
+Enterprise Architecture:
+https://docs.microsoft.com/en-us/azure/architecture/reference-architectures/ai/conversational-bot
+
+
+Bot Framework Links:
 
 https://github.com/Microsoft/botbuilder-js
 
